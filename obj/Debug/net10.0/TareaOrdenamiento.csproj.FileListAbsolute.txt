@@ -1,0 +1,14 @@
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/bin/Debug/net10.0/TareaOrdenamiento
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/bin/Debug/net10.0/TareaOrdenamiento.deps.json
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/bin/Debug/net10.0/TareaOrdenamiento.runtimeconfig.json
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/bin/Debug/net10.0/TareaOrdenamiento.dll
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/bin/Debug/net10.0/TareaOrdenamiento.pdb
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/obj/Debug/net10.0/TareaOrdenamiento.GeneratedMSBuildEditorConfig.editorconfig
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/obj/Debug/net10.0/TareaOrdenamiento.AssemblyInfoInputs.cache
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/obj/Debug/net10.0/TareaOrdenamiento.AssemblyInfo.cs
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/obj/Debug/net10.0/TareaOrdenamiento.csproj.CoreCompileInputs.cache
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/obj/Debug/net10.0/TareaOrdenamiento.dll
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/obj/Debug/net10.0/refint/TareaOrdenamiento.dll
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/obj/Debug/net10.0/TareaOrdenamiento.pdb
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/obj/Debug/net10.0/TareaOrdenamiento.genruntimeconfig.cache
+/Users/davidtorrico/Desktop/progra2/c#/TareaOrdenamiento/obj/Debug/net10.0/ref/TareaOrdenamiento.dll
